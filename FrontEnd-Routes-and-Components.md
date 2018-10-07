@@ -1,12 +1,12 @@
 ## Components and Routes
 
 ### Root
-- <SpectacleApp>(/browse)
-- <Navigation Bar>(/)
-- <Footer Bar>(/)
-- <Quiz Module> (/pick)
-- <Sign in Module>(/signin)
-- <Cart Container>(/cart/:user)
+- SpectacleApp(/browse)
+- Navigation Bar(/)
+- Footer Bar(/)
+- Quiz Module (/pick)
+- Sign in Module(/signin)
+- Cart Container(/cart/:user)
 
 ### SpectacleApp(/browse)
 -Spectacle Container
