@@ -10,16 +10,16 @@
 
 ### SpectacleApp(/browse)
 -Spectacle Container
-- - -Spectacle Search Bar
-- - -Spectacle Select Bar
-- - -Spectacle Jumbotron
-- - -Spectacle List 
-- - - -Spectacle List Item
-- - - -Spectacle Ads
-- - -Spectacle Show
+---Spectacle Search Bar
+---Spectacle Select Bar
+---Spectacle Jumbotron
+---Spectacle List 
+----Spectacle List Item
+----Spectacle Ads
+---Spectacle Show
 
 ### Cart Container(/cart/user)
--- Jumbotron
--- Spectacle Index
-- - -Spectacle Index Item
--- Jumbotron
+--Jumbotron
+--Spectacle Index
+---Spectacle Index Item
+--Jumbotron
