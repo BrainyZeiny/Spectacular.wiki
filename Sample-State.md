@@ -1,5 +1,5 @@
-`''`
-`\{`
+
+{`
   `entities: {`
     `user: {},`
     `spectacles: {`
@@ -260,9 +260,32 @@
   `},`
   `ui: {`
     `loading: {`
+      `indexLoading: false,z`
+      `detailLoading: false`
+    `}`
+  `}`
+`}`
+`''`st House'`
+      `},`
+      `'49': {`
+        `image_url: '/assets/49-1f631d26cc5d7ae8b1444fba9ac35c913d4eb43b3b9f9a393110ea5cf5bdf05b.jpg',`
+        `id: 49,`
+        `title: 'UCL Press'`
+      `},`
+      `'50': {`
+        `image_url: '/assets/50-10dcbff2c5006d825a9d06c827e72279f0fccedf741e19774b78f36864723530.jpg',`
+        `id: 50,`
+        `title: 'Goku Black'`
+      `}`
+    `}`
+  `},`
+  `session: {`
+    `id: null`
+  `},`
+  `ui: {`
+    `loading: {`
       `indexLoading: false,`
       `detailLoading: false`
     `}`
   `}`
 `}`
-`''`
