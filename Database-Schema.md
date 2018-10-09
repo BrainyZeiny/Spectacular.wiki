@@ -8,12 +8,12 @@
 | user_id    | integer | false | 
 | spectacle_id      | integer     |   false |
 
--Add index: user_id 
--Add index: spectacle_id
+- Add index: user_id 
+- Add index: spectacle_id
 
 #### Cart-Items Associations
--belongs_to Spectacles
--belongs_to User
+- belongs_to Spectacles
+- belongs_to User
 
 ## User 
 | column_name       | value           | null |
