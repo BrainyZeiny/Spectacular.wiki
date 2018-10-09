@@ -2,7 +2,7 @@
 
 ### Root
 - SpectacleApp **(/browse)**
-- Navigation **Bar(/)**
+- Navigation **(/)**
 - Footer Bar **(/)**
 - Quiz Module **(/pick)**
 - Sign in Module **(/signin)**
