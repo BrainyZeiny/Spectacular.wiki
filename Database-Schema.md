@@ -7,8 +7,10 @@
 | ------------- |:-------------:| -----:|
 | user_id    | integer | false | 
 | spectacle_id      | integer     |   false |
+
 -Add index: user_id 
 -Add index: spectacle_id
+
 ###Cart-Items Associations
 -belongs_to Spectacles
 -belongs_to User
@@ -20,6 +22,7 @@
 | username | string     |    true |
 | password_digest | string      |    true |
 | session_token | string      |    true |
+
 ###User-Associations
 - has_many :cartitems
 - has_many :cart
@@ -36,6 +39,7 @@
 | price    | float | true |
 | fit    | string | true |
 | spectacle | string | true
+
 ###Spectacle-Associations
 - has_many :cartitems
 - has_many :users_cart    
