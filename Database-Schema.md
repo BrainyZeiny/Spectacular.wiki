@@ -18,10 +18,10 @@
 ## User 
 | column_name       | value           | null |
 | ------------- |:-------------:| -----:|
-| user_id    | integer | true |
-| username | string     |    true |
-| password_digest | string      |    true |
-| session_token | string      |    true |
+| user_id    | integer | false |
+| username | string     |    false |
+| password_digest | string      |    false |
+| session_token | string      |    false |
 
 #### User-Associations
 - has_many :cartitems
@@ -30,15 +30,15 @@
 ## Spectacle 
 | column_name       | value           | null |
 | ------------- |:-------------:| -----:|
-| color    | string | true |
-| shape | string     |    true |
+| color    | string | false |
+| shape | string     |    false |
 | material | string      |    true |
 | sex | string      |    true |
-| title    | string | true |
+| title    | string | false |
 | description    | text | true |
-| price    | float | true |
-| fit    | string | true |
-| spectacle | string | true
+| price    | float | false |
+| fit    | string | false |
+| spectacle | string | false
 
 #### Spectacle-Associations
 - has_many :cartitems
