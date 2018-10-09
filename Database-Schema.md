@@ -1,4 +1,4 @@
-##Schema Design
+## Schema Design
 
 [For Image Link of Schema on Rails:] (https://i.imgur.com/1mUTwMn.png)
 
@@ -11,7 +11,7 @@
 -Add index: user_id 
 -Add index: spectacle_id
 
-###Cart-Items Associations
+### Cart-Items Associations
 -belongs_to Spectacles
 -belongs_to User
 
@@ -23,7 +23,7 @@
 | password_digest | string      |    true |
 | session_token | string      |    true |
 
-###User-Associations
+### User-Associations
 - has_many :cartitems
 - has_many :cart
    
@@ -40,7 +40,7 @@
 | fit    | string | true |
 | spectacle | string | true
 
-###Spectacle-Associations
+### Spectacle-Associations
 - has_many :cartitems
 - has_many :users_cart    
 
